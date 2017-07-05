@@ -12,3 +12,10 @@ Le but de cette page est de fournir une liste de contenu pour fixer et expliquer
 * Les apostrophes courbées = à proscrire. Utilisez des apostrophes droites.
 1. Correct : c'est
 1. Fautif : c’est
+# Références
+* Le livre source
+1. http://riichi.dynaman.net - Le site de l'auteur, Daina Chiba
+* Les wikis
+1. http://chuuren.fr/wiki/ - Le wiki francophone
+1. http://arcturus.su/mjw/ - Le wiki anglophone
+1. https://ja.wikipedia.org/wiki/%E9%BA%BB%E9%9B%80 - La page  "mah-jong" du Wikipédia japonais
