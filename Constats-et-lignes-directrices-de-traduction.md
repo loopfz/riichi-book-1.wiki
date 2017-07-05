@@ -12,6 +12,8 @@ Le but de cette page est de fournir une liste de contenu pour fixer et expliquer
 * Les apostrophes courbées = à proscrire. Utilisez des apostrophes droites.
 1. Correct : c'est
 1. Fautif : c’est
+## En cas de doute...
+* http://www.chuuren.fr/wiki/Projet:Normes_de_typographie_et_d%27%C3%A9dition
 # Références
 * Le livre source
 1. http://riichi.dynaman.net - Le site de l'auteur, Daina Chiba
