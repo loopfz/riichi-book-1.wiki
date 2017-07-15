@@ -14,6 +14,9 @@ En considérant la présentation du texte, il faudra utiliser la structure "les 
 * Les apostrophes courbées = à proscrire. Utilisez des apostrophes droites.
 1. Correct : c'est
 1. Fautif : c’est
+## Concordances et discordances 
+Bien d'entre vous sont au courant de ma page multilingue de terminologie ici : http://arcturus.su/wiki/List_of_terminology_translations#List_of_terms . Ceci étant dit, la liste n'est pas autoritaire ni 100 % exacte ou à point pour un usage direct. Il faut savoir adapter. La liste ci-dessous contient des termes qui sont encore à débattre ou bien qui ont fait l'objet de disputes et/ou de corrections.
+* [37311 shuupai] Pas décidé. "terme37311" prend sa place dans le texte d'ici à ce qu'on choisisse définitivement un terme.
 ## En cas de doute...
 * http://www.chuuren.fr/wiki/Projet:Normes_de_typographie_et_d%27%C3%A9dition
 # Références
