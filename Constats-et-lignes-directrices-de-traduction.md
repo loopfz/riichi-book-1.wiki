@@ -4,7 +4,7 @@ Le but de cette page est de fournir une liste de contenu pour fixer et expliquer
 ### Mahjong, mah-jong, majong, ou quoi...
 * Utilisez "mah-jong" sauf si les circonstances (citation, nom propre, etc.) l'exigent.
 ## Accords
-* Brelan de valeur + caché = ?
+* Brelan de valeur + caché = **brelan caché de valeur**.
 ## Terminologie
 ### Réquisition vs. appel
 * Appel, sauf en première instance du texte : "appel (réquisition)".
@@ -20,4 +20,4 @@ Le but de cette page est de fournir une liste de contenu pour fixer et expliquer
 * Les wikis
 1. http://chuuren.fr/wiki/ - Le wiki francophone
 1. http://arcturus.su/mjw/ - Le wiki anglophone
-1. https://ja.wikipedia.org/wiki/%E9%BA%BB%E9%9B%80 - La page  "mah-jong" du Wikipédia japonais
+1. https://ja.wikipedia.org/wiki/%E9%BA%BB%E9%9B%80 - La page "mah-jong" du Wikipédia japonais
