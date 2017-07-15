@@ -6,6 +6,8 @@ Le but de cette page est de fournir une liste de contenu pour fixer et expliquer
 ## Accords
 * Brelan de valeur + caché = **brelan caché de valeur**.
 ## Terminologie
+### Tuiles X / de X versus les X.
+En considérant la présentation du texte, il faudra utiliser la structure "les tuiles X" plutôt que "les X". Selon moi, cela mériterait une note du traducteur, mais je ne veux pas l'insérer sans avoir réfléchi comment aborder le sujet avec le lecteur. 
 ### Réquisition vs. appel
 * Appel, sauf en première instance du texte : "appel (réquisition)".
 ## Pépins technologiques
