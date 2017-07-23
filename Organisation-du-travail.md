@@ -7,10 +7,10 @@ Ici, on se servira de GitHub afin de distribuer/réserver le travail, afin de ma
 * RB1 0 Préface : (libre)
 * RB1 1 - Introduction à Tenhou, 1re partie [1re passe, 3% (586)] : (libre) 
 * RB1 2 - Le guide Tenhou, 2e partie [1re passe, 5% (305)] : (libre) 
-* RB1 3 - Les bases du mah-jong japonais [1re passe, 8% (970)] : **(Actif : TrollOfNova 15 juillet)** 
-* RB1 4 - La méthode des cinq blocs [1re passe, 1% (725)] : (libre) 
-* RB1 5 - "Pursuing yaku" [1re passe, 1% (689)] : (libre) 
-* RB1 6 - Pointage [1re passe, 1% (608)] : (libre) 
+* RB1 3 - Les bases du mah-jong japonais [1re passe, 8% (970)] : **(Actif : TrollOfNova 23 juillet)** 
+* RB1 4 - La méthode des cinq blocs [1re passe, 1% (725)] : **(Actif : TrollOfNova 23 juillet)** 
+* RB1 5 - "Pursuing yaku" [1re passe, 1% (689)] : **(Actif : Bacucysone 23 juillet)** 
+* RB1 6 - Pointage [1re passe, 1% (608)] : **(Actif : Nerall 23 juillet)** 
 * RB1 7 - "Riichi judgement" [1re passe, 1% (735)] : (libre) 
 * RB1 8 - La défense [1re passe, 1% (595)] : (libre) 
 * RB1 9 - Les appels (réquisitions) [1re passe, 1% (456)] : (libre) 
